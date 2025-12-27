@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "613525486848",
+    "project_id": "fit-express-asu",
+    "storage_bucket": "fit-express-asu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:613525486848:android:80afc3c00584b54c5607e5",
+        "android_client_info": {
+          "package_name": "com.fitexpress.robotdelivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4srnQPjlgPnmaVNSGMAAHwXUgrNN2VWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
